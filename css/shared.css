@@ -1,0 +1,56 @@
+@font-face {
+    font-family: tea;
+    src: url(../Tea-Regular.otf);
+}
+@font-face {
+    font-family: 'FMono-Med';
+    src: url(../FeatureMono-Medium.ttf);
+}
+@font-face {
+    font-family: Fmono-Bld;
+    src: url(../FeatureMono-Bold.ttf);
+}
+
+#title:hover{
+    cursor: default;
+}
+
+body {
+    margin-left: 3em;
+    margin-right: 3em;
+    background-color: #ac6a85;
+}
+
+#title {
+    font-family: "tea";
+    font-size: 30px;
+    color: #e78e9e;
+    text-align: end;
+}
+body a{
+    font-family: Fmono-Bld;
+    font-size: 15px;
+}
+
+.nav{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-align: center;
+    box-sizing: border-box;
+    width: 25%;
+    float: left;
+}
+
+.nav:link{
+    color: #582834;
+    text-decoration: none;
+}
+.nav:hover{
+    color: antiquewhite;
+    text-decoration: underline;
+}
+.nav:visited{
+    color: #582834;
+    text-decoration: none;
+}
+

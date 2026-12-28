@@ -1,0 +1,25 @@
+.link{
+    position: relative;
+    margin-left: 85px;
+    font-family: Fmono-Med;
+    font-size: 15px;
+    color: #f3a3b8;
+}
+
+.link:link{
+    text-decoration: none;
+}
+.link:hover{
+    color: rgb(250, 215, 236);
+    text-decoration: underline;
+}
+
+#special{
+    position: relative;
+    top: 400px;
+}
+#special:hover{
+    text-decoration: none;
+    cursor: default;
+}
+
